@@ -6,7 +6,7 @@ Product owner in Toronto. I build software I use every day, and run it on a serv
 
 ## What I'm building
 
-I'm moving my working projects here as they're ready to go public. They all start the same way: something I wanted was rented, closed, or fed by a feed I didn't ask for — so I wrote the version that lives on my own machine.
+I'm moving my working projects here as they're ready to go public. They all start the same way: something I wanted was rented, closed, or fed by a feed I didn't ask for — so I wrote the version that I wanted that lives on my own machine. More especially the ecosystem that allows each independent project to share data with each other.
 
 **[Front to Back](https://music.brkovic.duckdns.org/)** — a music library that treats listening as a commitment. Albums play front to back, "didn't make it through" is first-class data, and the recommender can only draw from your own shelf. Live, self-hosted, 76 albums heard from first track to last.
 
